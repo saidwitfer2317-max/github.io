@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Договор</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+        .agreement-text {
+            width: 70%;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            margin-bottom: 20px;
+        }
+        button {
+            display: inline-block;
+            padding: 10px 20px;
+            cursor: pointer;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease-in-out;
+            font-size: 16px;
+            margin-right: 10px;
+        }
+        .confirm-btn {
+            background-color: green;
+        }
+        .decline-btn {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+<div class="agreement-text">
+    Текст вашего договора здесь...
+</div>
+
+<!-- Кнопка подтверждения -->
+<button onclick="showMessage('Вы подтвердили договор.')" class="confirm-btn">Подтвердить</button>
+
+<!-- Кнопка отказа -->
+<button onclick="showMessage('Вы отказались от договора.')" class="decline-btn">Отказаться</button>
+
+<script>
+// Функция показывает уведомление о выбранном действии
+function showMessage(message) {
+    alert(message);
+}
+</script>
+</body>
+</html>
